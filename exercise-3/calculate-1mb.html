@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>เครื่องคำนวณ 1 ล้านบาทแรก เก็บเท่าไหร่?</title>
+
+	<!-- อ้างอิงจาก Google Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Maitree:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="font-family: 'Maitree', sans-serif;">
+	<h1>โปรแกรมคำนวณ 1 ล้านบาท โดย 641310134</h1>
+	<p>เก็บเท่าไหร่? เก็บนานมั้ย? ผลตอบแทนกี่เปอร์เซ็นต์% เทียบตอนนี้กับอีก 5 ปี</p>
+
+	<p>ระบุปีเกิด (ค.ศ.)<br>
+		<input type="number" id="birthYear" value="2003">
+	</p>
+
+	<p>ระบุจำนวนเงินที่ต้องการออมต่อเดือน<br>
+		<input type="number" id="monthly" value="3134">
+	</p>
+
+	<p>ต้องไปวางเงินไว้ที่ผลตอบแทนกี่ % ?<br>
+		<input type="number" id="rate" value="0.4" step="0.5">
+	</p>
+
+	<button id="btnCalc">คำนวณ</button>
+
+	<div id="resultArea" hidden>
+		<div id="summary"></div>
+		<canvas id="canvas" width="800" height="460"></canvas>
+		<br>
+		<button id="btnSave">บันทึกรูป .png</button>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
